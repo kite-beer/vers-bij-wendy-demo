@@ -1,9 +1,5 @@
-# Vers Bij Wendy – openbare conceptdemo
+# Vers Bij Wendy – v2 concept
 
-Deze repository bevat een zelfstandige HTML-demopagina voor GitHub Pages. De privé-ontwikkelrepository blijft apart.
+Responsive websiteconcept met frisse Zonnige lunch-stijl, opvallende Tip van Wendy, categorieën, lokaal bewaarde bestellijst, dynamische status, bel- en routeknoppen. Publicatie vanaf `main` via GitHub Pages; deze v2 staat eerst op een featurebranch ter beoordeling.
 
-## Publicatie
-Ga naar Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save.
-
-## Let op
-Dit is geen officiële site. Menu, prijzen, beoordeling, openingstijden en special moeten nog worden bevestigd. De bestellijst plaatst geen bestelling en verwerkt geen betaling.
+**Belangrijk:** alle menu-items, prijzen, reviewcijfers en de special zijn conceptgegevens. Geen online bestelling of betaling. Verifieer alles met Wendy vóór officiële publicatie.
